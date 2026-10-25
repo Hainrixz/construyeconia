@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Enrique Rocha (@soyenriquerocha)
+# SPDX-License-Identifier: MIT
+# id: er-513bb981
 # ─────────────────────────────────────────────
 # Created by @soyEnriqueRocha
 # In collaboration with @tododeia

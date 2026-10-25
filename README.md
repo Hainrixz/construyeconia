@@ -69,3 +69,10 @@ usa estos comandos dentro de Codex:
 - [Tailwind CSS](https://tailwindcss.com)
 - [Framer Motion](https://motion.dev)
 - [Codex CLI](https://github.com/openai/codex)
+
+<!-- marca-agua:inicio -->
+
+---
+
+<sub>Hecho por **Enrique Rocha (@soyenriquerocha)** · [tododeia.com](https://www.tododeia.com)⁠​‌‌​​‌​‌​‌‌‌​​‌​​​‌​‌‌​‌​​‌‌​‌​‌​​‌‌​​​‌​​‌‌​​‌‌​‌‌​​​‌​​‌‌​​​‌​​​‌‌‌​​‌​​‌‌‌​​​​​‌‌​​​‌⁠</sub>
+<!-- marca-agua:fin -->
