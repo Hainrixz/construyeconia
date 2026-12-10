@@ -25,7 +25,7 @@ el agente vive dentro del proyecto y guía todo el flujo en lenguaje natural.
 abre Terminal y pega:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/Hainrixz/construyeconia/main/scripts/setup-mac.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/construyeconia/main/scripts/setup-mac.sh)
 ```
 
 ### windows
@@ -33,13 +33,13 @@ bash <(curl -fsSL https://raw.githubusercontent.com/Hainrixz/construyeconia/main
 abre PowerShell y pega:
 
 ```powershell
-irm https://raw.githubusercontent.com/Hainrixz/construyeconia/main/scripts/setup-windows.ps1 | iex
+irm https://raw.githubusercontent.com/soyenriquerocha/construyeconia/main/scripts/setup-windows.ps1 | iex
 ```
 
 ### ubuntu/debian
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/Hainrixz/construyeconia/main/scripts/setup-ubuntu.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/construyeconia/main/scripts/setup-ubuntu.sh)
 ```
 
 ## reanudar

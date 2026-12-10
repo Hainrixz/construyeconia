@@ -4,12 +4,12 @@
 # Redistribution without credit is not permitted.
 # ─────────────────────────────────────────────
 # construyeconia — setup Windows
-# Run with: irm https://raw.githubusercontent.com/Hainrixz/construyeconia/main/scripts/setup-windows.ps1 | iex
+# Run with: irm https://raw.githubusercontent.com/soyenriquerocha/construyeconia/main/scripts/setup-windows.ps1 | iex
 
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
 $ErrorActionPreference = "Stop"
 
-$REPO_URL = "https://github.com/Hainrixz/construyeconia.git"
+$REPO_URL = "https://github.com/soyenriquerocha/construyeconia.git"
 $INSTALL_DIR = "$HOME\Desktop\construyeconia"
 
 function Show-BlueprintSplash {

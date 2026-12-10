@@ -8,13 +8,13 @@
 # Redistribution without credit is not permitted.
 # ─────────────────────────────────────────────
 # construyeconia — setup macOS / Linux / WSL
-# Run with: bash <(curl -fsSL https://raw.githubusercontent.com/Hainrixz/construyeconia/main/scripts/setup-mac.sh)
+# Run with: bash <(curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/construyeconia/main/scripts/setup-mac.sh)
 #
 # Idempotente: seguro para correr varias veces.
 
 set -e
 
-REPO_URL="https://github.com/Hainrixz/construyeconia.git"
+REPO_URL="https://github.com/soyenriquerocha/construyeconia.git"
 INSTALL_DIR="$HOME/Desktop/construyeconia"
 
 print_blueprint_splash() {
